@@ -30,7 +30,7 @@ jobs:
       - name: Prepare website files
         run: |
           mkdir public
-          cp index.html auth-config.js public/
+          cp index.html auth-config.js manifest.webmanifest axoworld-icon.svg axoworld-icon-192.png axoworld-icon-512.png sw.js public/
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v3

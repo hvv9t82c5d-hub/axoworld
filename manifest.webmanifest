@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "AxoWorld",
+  "short_name": "AxoWorld",
+  "description": "A personalized and customizable social media experience",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#15132f",
+  "theme_color": "#15132f",
+  "icons": [
+    {
+      "src": "./axoworld-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
