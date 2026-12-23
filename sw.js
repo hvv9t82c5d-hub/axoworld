@@ -1,5 +1,5 @@
-const CACHE_NAME = "axoworld-v5";
-const APP_FILES = ["./", "./index.html", "./manifest.webmanifest", "./axoworld-icon.svg", "./axoworld-icon-192.png", "./axoworld-icon-512.png", "./auth-config.js"];
+const CACHE_NAME = "axoworld-v6";
+const APP_FILES = ["./", "./index.html", "./manifest.webmanifest", "./axoworld-icon.svg", "./axoworld-icon-192.png", "./axoworld-icon-512.png", "./auth-config.js", "./social.js", "./social.css"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_FILES)));
