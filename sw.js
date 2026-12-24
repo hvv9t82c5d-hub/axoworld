@@ -1,4 +1,4 @@
-const CACHE_NAME = "axoworld-v13";
+const CACHE_NAME = "axoworld-v14";
 const APP_FILES = ["./", "./index.html", "./manifest.webmanifest", "./axoworld-icon.svg", "./axoworld-icon-192.png", "./axoworld-icon-512.png", "./auth-config.js", "./social.js", "./social.css"];
 
 self.addEventListener("install", (event) => {
